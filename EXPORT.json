@@ -1,0 +1,20 @@
+{
+  "lab": 6,
+  "repository": "sdlc-lab6",
+  "upstream": "Rd1v1/-----",
+  "files": {
+    ".dockerignore": "45425a29eb7d8597a68eaeeeca751cc303bdb83b3363f63225b17f7d129ecff6",
+    ".gitignore": "064bc1b7ebc312367f4c12a9085a2006948a13856005702dc0a9701fec12df26",
+    "README.md": "ffec0ccd2456fc0670242c05f7a4d04b2fcd6c2f929f19e62d925f31adf19725",
+    "VALIDATION.md": "e918c37cd8879b9c8af6bf9db1daebdd855d0555e27ede5abd523c5e5c5f4bd5",
+    "docs/lab6-report.md": "729361cf72cee91c91e46baf9d3c9b77d97207695591a27e964ab2815093003f",
+    "evidence/lab6-debug.json": "3dd5b1ce4d96807327c226c228b3832e99ec42e30e881524d0a51bdcd959e975",
+    "lab6/check.py": "fb3537c6ff20928ae582e7683e31c30a6b12eb116a22075f23c8b01ffaf3da48",
+    "lab6/debug.gdb": "743edd2b977da31680797fc7beebf5f5dd848157556001f44c1762ad4165f61e",
+    "lab6/Dockerfile": "934daa7e452696af88ddc22629cec3bae6e6337e6f34f5959ab7878b853042e6",
+    "lab6/fixed.c": "2a000ef52314beb3459daa7751085ecd9825a540195d3f906db9c58440909730",
+    "lab6/original.c": "6760426797a84dcb46eba1d3bcb31ce0d66932e109832fd6c145a548af191451",
+    "lab6/README.md": "9214ba3495453fc467f022b5ae996d59527692e625564ef6c9e4571e2e844b0e",
+    "validation/dynamic.json": "756393ad43f70b24a5c3652cd29efc9bbde1984dd5bd4500899a9c7beaaf04f8"
+  }
+}
