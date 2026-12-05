@@ -1,10 +1,5 @@
-# LAB 6 — запуск
+# LAB 6 — безопасный просмотр каталога на C
 
-Команды выполняются из корня репозитория. Нужен Docker Desktop с Linux engine. Вариант 4 (последняя цифра билета — 0).
+Вариант 4. Программа читает путь с контролем длины и просматривает каталог через POSIX API.
 
-```powershell
-docker build -t sdlc-lab6:local lab6
-docker run --rm --network none --read-only --tmpfs /tmp:rw,noexec,nosuid,size=64m --cap-drop ALL --security-opt no-new-privileges sdlc-lab6:local
-```
-
-Результаты gdb, ASan и проверки исправления выводятся в консоль. Контейнер удаляется после завершения.
+[Исходники, команды Docker и результаты проверки](labs4-8/lab6/README.md)

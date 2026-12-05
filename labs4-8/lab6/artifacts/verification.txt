@@ -1,0 +1,19 @@
+fixed.c
+Expected a directory path.
+Rejected empty input
+opendir: No such file or directory
+Rejected nonexistent input
+Invalid or oversized path.
+Rejected oversized input
+Breakpoint 1 at 0x11c9: file fixed.c, line 7.
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib/x86_64-linux-gnu/libthread_db.so.1".
+
+Breakpoint 1, read_path (buffer=buffer@entry=0x7ffe31a9e3c0 "P\003", size=size@entry=4096) at fixed.c:7
+7	{
+$1 = 4096
+checked
+fixed
+fixed.c
+check.sh
+[Inferior 1 (process 42) exited normally]
