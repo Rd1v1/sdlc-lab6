@@ -4,6 +4,7 @@ UID=10001
 ASan + UBSan: testing fixed.c
 PASS directory metadata and symlink, CRLF input
 PASS file path with spaces, EOF without newline
+PASS shell metacharacters in file name are treated as path data
 PASS 4095-byte path
 PASS empty (exit 1)
 PASS missing (exit 1)

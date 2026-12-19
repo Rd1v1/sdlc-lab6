@@ -44,6 +44,13 @@ check_success
 grep -Eq '^- 0600 1 10001 10001 4 [^ ]+ .*/test file$' "$work/out"
 printf 'PASS file path with spaces, EOF without newline\n'
 
+printf 'literal' > "$work/catalog/name;touch marker"
+printf '%s\n' "$work/catalog/name;touch marker" > "$work/input"
+check_success
+grep -Fq "$work/catalog/name;touch marker" "$work/out"
+test ! -e marker
+printf 'PASS shell metacharacters in file name are treated as path data\n'
+
 printf '%4095s\n' . | tr ' ' / > "$work/input"
 check_success
 printf 'PASS 4095-byte path\n'
