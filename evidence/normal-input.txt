@@ -1,0 +1,7 @@
+Normal-input source review | UID=10001 | capabilities=0 | no_new_privs=1
+gcc (Debian 12.2.0-14+deb12u1) 12.2.0
+GNU gdb (Debian 13.1-3) 13.1
+PASS original.c: main reached
+PASS original.c: ordinary path '.' read and validated
+PASS original.c: stopped before system() at line 28
+PASS process terminated at breakpoint before command execution
