@@ -1,0 +1,13 @@
+gcc (Debian 12.2.0-14+deb12u1) 12.2.0
+GNU gdb (Debian 13.1-3) 13.1
+UID=10001
+ASan + UBSan: testing fixed.c
+PASS directory metadata and symlink, CRLF input
+PASS file path with spaces, EOF without newline
+PASS 4095-byte path
+PASS empty (exit 1)
+PASS missing (exit 1)
+PASS oversized (exit 1)
+PASS NUL (exit 1)
+read_path capacity = 4096
+PASS GDB breakpoint and normal exit

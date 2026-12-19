@@ -20,3 +20,12 @@ artifacts/
 .vscode/
 .state/
 repositories/
+*.o
+*.core
+core
+core.*
+*.pem
+*.key
+*.log
+labs4-8/lab6/checked
+labs4-8/lab6/fixed
